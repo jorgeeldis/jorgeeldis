@@ -4,10 +4,10 @@ I'm Jorge! I'm an Electrical and Electronics Engineer based in Panama 🇵🇦
 
 #### 🌱 My latest projects
 
+- [jorgeeldis/parkbot](https://github.com/jorgeeldis/parkbot) - 
 - [jorgeeldis/paradox2180](https://github.com/jorgeeldis/paradox2180) - This repository has the frontend and backend code to build the Edge-AI companion Paradox 2180 using PSOC EdgeAI E84 kit and ModusToolbox 
 - [jorgeeldis/atomicagearcacde](https://github.com/jorgeeldis/atomicagearcacde) - 
 - [jorgeeldis/synthpad1986](https://github.com/jorgeeldis/synthpad1986) - Standalone touchscreen synthesizer built on the Arduino UNO Q with App Lab Bricks: 13 synth pads, 5 wave pads, two knobs, live waveform and effect control.
-- [jorgeeldis/cyberwave](https://github.com/jorgeeldis/cyberwave) - CYBERWAVE is a futuristic, cyberpunk-inspired interactive restaurant signage system built on a Raspberry Pi 5.
 
 #### ⭐ Recent Stars
 
